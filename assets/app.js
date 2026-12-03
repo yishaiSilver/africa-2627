@@ -222,6 +222,7 @@
         (o.room_usd ? ' · ' + usd(o.room_usd) + '/room' : '') + '</small></div>' +
       '<p><b>Includes:</b> ' + mdInline(o.includes || l.includes) + '</p>' +
       '<p>' + mdInline(o.why || l.why) + '</p>' +
+      ((o.booking || l.booking) ? '<p class="booking"><b>Book:</b> ' + mdInline(o.booking || l.booking) + '</p>' : '') +
       (o.notes ? '<p class="alts-note">' + mdInline(o.notes) + '</p>' : '');
     if ((l.options || []).length > 1) {
       var cur = (pickedOption(l, i) || l.options[0]).id;

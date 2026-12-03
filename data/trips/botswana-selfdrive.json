@@ -222,7 +222,8 @@
       "includes": "~$90/room B&B. Dec 30 and Jan 5.",
       "why": "Vehicle handover and the big shop; then a shower, laundry and the restock between the Kalahari and the Okavango.",
       "alternatives": "Old Bridge Backpackers or Audi Camp have rooms, or camp there for less.",
-      "url": "https://www.booking.com/city/bw/maun.html"
+      "url": "https://www.booking.com/city/bw/maun.html",
+      "booking": "Audi Camp: info@audisafaris.com · +267 686 0599. Old Bridge Backpackers: reservations@maun-backpackers.com · +267 686 2406 (unreliable)."
     },
     {
       "name": "Nxai Pan South Camp",
@@ -234,7 +235,8 @@
       "includes": "Ablution block; Xomae-run (xomaesites@botsnet.bw).",
       "why": "Closest site to the main waterhole.",
       "alternatives": "Baines' Baobabs (also Xomae) if it's full.",
-      "url": "https://blog.tracks4africa.co.za/how-to-book-campsites-in-botswana-national-parks/"
+      "url": "https://blog.tracks4africa.co.za/how-to-book-campsites-in-botswana-national-parks/",
+      "booking": "Xomae Group, Maun. WhatsApp +267 7320 4634 · reservations@xomaecamps.co.bw (cc bookings@xomaesites.com) · office +267 686 2221."
     },
     {
       "name": "Deception Valley campsite (CKGR)",
@@ -246,7 +248,8 @@
       "includes": "DWNP-run (dwnp@gov.bw); long-drop at best, no showers. Bring all water.",
       "why": "In the middle of the valley; lions often walk through.",
       "alternatives": "Kori, Sunday Pan, Leopard Pan or Passarge if it's full.",
-      "url": "https://www.africanreservations.com/CKGR-Campsites"
+      "url": "https://www.africanreservations.com/CKGR-Campsites",
+      "booking": "DWNP Reservations (no online system). Gaborone +267 318 0774 or +267 397 1405 · Maun +267 686 1265 / 686 0368 · dwnp@gov.bw. Phone first; email is slow."
     },
     {
       "name": "Khama Rhino Sanctuary campsite",
@@ -258,7 +261,8 @@
       "includes": "Shaded sites, hot showers; book via krst@khamarhinosanctuary.org.bw or the online portal. Guided drives and rhino trails available.",
       "why": "The trip's rhino stop: white rhino almost certain, black rhino possible.",
       "alternatives": "Chalets at the sanctuary.",
-      "url": "https://khamarhinosanctuary.org.bw"
+      "url": "https://khamarhinosanctuary.org.bw",
+      "booking": "Khama Rhino Sanctuary Trust. Reception +267 463 0713 · krst@khamarhinosanctuary.org.bw · khamarhinosanctuary.org.bw/bookings."
     },
     {
       "name": "Third Bridge campsite, Moremi",
@@ -270,7 +274,8 @@
       "includes": "Xomae-run; ablution block, unfenced.",
       "why": "Mboma loop and the lagoons: lion, leopard, hippos, crocodiles.",
       "alternatives": "A second night at Xakanaxa, or South Gate, if it hasn't reopened after the floods.",
-      "url": "https://moremipark.com/lodges/third-bridge-campsite/"
+      "url": "https://moremipark.com/lodges/third-bridge-campsite/",
+      "booking": "Xomae Group, Maun. WhatsApp +267 7320 4634 · reservations@xomaecamps.co.bw · office +267 686 2221."
     },
     {
       "name": "Xakanaxa campsite, Moremi",
@@ -282,7 +287,8 @@
       "includes": "Kwalate-run (kwalatesafari@gmail.com, +267 686 1448); ablution block.",
       "why": "On the lagoons: hippos, leopard area, boat station nearby.",
       "alternatives": "South Gate or Third Bridge.",
-      "url": "https://semowi.com/xakanaxa-campsite-booking-guide/"
+      "url": "https://semowi.com/xakanaxa-campsite-booking-guide/",
+      "booking": "Kwalate Safaris, Maun. kwalatesafari@gmail.com · +267 686 5551 · mobiles +267 7130 8283 / 7130 7435. Pay only with details given by phone (a look-alike site exists)."
     },
     {
       "name": "Khwai (Magotho) community campsite",
@@ -294,7 +300,8 @@
       "includes": "P400 pp; basic ablutions (water unreliable). Book with reservations@khwaitrust.co.bw, plus the guided drives.",
       "why": "Elephants, hippos and leopards along the river; community guides for off-road and night drives.",
       "alternatives": "North Gate (SKL) on the Moremi side.",
-      "url": "https://khwaitrust.co.bw/camp-sites.html"
+      "url": "https://khwaitrust.co.bw/camp-sites.html",
+      "booking": "Khwai Development Trust, Maun. reservations@khwaitrust.co.bw · +267 686 2361 (ask for Oudy)."
     },
     {
       "name": "Savuti campsite",
@@ -306,7 +313,8 @@
       "includes": "SKL-run (reservations@sklcamps.co.bw); ablutions, hot water some of the time.",
       "why": "Savuti Marsh lions, the green-season zebra migration and elephants.",
       "alternatives": "Hardest to replace: a 3rd Khwai night and a long drive, or the Maun loop.",
-      "url": "https://app.ioverlander.com/places/6329-savuti-campsite"
+      "url": "https://app.ioverlander.com/places/6329-savuti-campsite",
+      "booking": "SKL Camps, Maun (Mapula Lodge). reservations@sklcamps.co.bw · +267 686 5365 / 686 5366 · sklcamps.com."
     },
     {
       "name": "Ihaha campsite, Chobe Riverfront",
@@ -318,7 +326,8 @@
       "includes": "Kwalate-run (book by email or phone, not via unofficial booking sites); riverside pitches, solar-heated showers.",
       "why": "On the Chobe River: elephants, buffalo, hippos and crocodiles at dawn and dusk.",
       "alternatives": "Senyati Safari Camp, Chobe Safari Lodge or Thebe River campsites in Kasane.",
-      "url": "https://blog.tracks4africa.co.za/how-to-book-campsites-in-botswana-national-parks/"
+      "url": "https://blog.tracks4africa.co.za/how-to-book-campsites-in-botswana-national-parks/",
+      "booking": "Kwalate Safaris, Maun. +267 686 5551 · kwalatesafari@gmail.com. Backup: Senyati Safari Camp, senyatisafaricamp@gmail.com · +267 71 881 306."
     },
     {
       "name": "Victoria Falls hotel",
