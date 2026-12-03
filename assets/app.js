@@ -566,20 +566,22 @@
           .addTo(map).bindTooltip(p.name, { direction: 'top', offset: [0, n >= 0 ? -12 : -5] });
       });
 
-      var labelled = {};
+      var labelled = {}, flightLayers = [];
       legs.forEach(function (l) {
         var a = places[l.from], b = places[l.to]; if (!a || !b) return;
         var A = [a.lat, a.lng], B = [b.lat, b.lng];
         var flight = l.mode === 'flight';
         var pts = flight ? arc(A, B) : [A, B];
         var line = L.polyline(pts, { color: flight ? cFlight : cRoad, weight: flight ? 2.5 : 4, dashArray: flight ? '6 7' : null, opacity: .9 }).addTo(map);
+        if (flight) flightLayers.push(line);
         var midPt = pts[Math.floor(pts.length / 2)];
         if (!flight) midPt = [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
         var pairKey = [l.from, l.to].sort().join('-');
         if (!labelled[pairKey] && hoursOf(l.duration)[1] >= 1) {
           labelled[pairKey] = true;
-          L.tooltip({ permanent: true, direction: 'center', className: 'dur ' + l.mode })
+          var tt = L.tooltip({ permanent: true, direction: 'center', className: 'dur ' + l.mode })
             .setLatLng(midPt).setContent((flight ? '✈ ' : '🚙 ') + l.duration).addTo(map);
+          if (flight) flightLayers.push(tt);
         }
         line.bindPopup('<b>' + esc(places[l.from].name) + ' → ' + esc(places[l.to].name) + '</b><br>' + esc(fmtDate(l.date)) + ' · ' + esc(l.duration) + '<br>' + esc(l.detail || ''));
         legLayers.push(line);
@@ -616,7 +618,10 @@
       var allB = L.featureGroup(legLayers).getBounds();
       var regionCodes = Object.keys(places).filter(inRegion);
       var keB = regionCodes.length ? L.latLngBounds(regionCodes.map(function (c) { return [places[c].lat, places[c].lng]; })) : allB;
-      var views = { all: function () { map.fitBounds(allB, { padding: [30, 30] }); }, region: function () { map.fitBounds(keB, { padding: [50, 50] }); } };
+      var roadLines = legLayers.filter(function (x) { return flightLayers.indexOf(x) < 0; });
+      var setFlights = function (on) { flightLayers.forEach(function (x) { if (on) x.addTo(map); else map.removeLayer(x); }); };
+      var views = { drive: function () { setFlights(false); if (roadLines.length) map.fitBounds(L.featureGroup(roadLines).getBounds(), { padding: [40, 40] }); },
+        all: function () { setFlights(true); map.fitBounds(allB, { padding: [30, 30] }); }, region: function () { setFlights(true); map.fitBounds(keB, { padding: [50, 50] }); } };
       var rb = $('.map-tools [data-view=region]');
       if (rb) { rb.textContent = (cfg().region && cfg().region.label) || 'Zoom in'; rb.hidden = !regionCodes.length; }
       views.all();
