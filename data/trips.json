@@ -126,6 +126,12 @@
       "label": "Botswana self-drive + Victoria Falls + Istanbul · Jan 16",
       "summary": "Self-drive 4x4 with two rooftop tents from Maun to Kasane: Nxai Pan, 2 nights in the Central Kalahari for lions and cheetah, white rhino at Khama, Moremi and Khwai for leopards, wild dogs, hippos and crocodiles, then Savuti's lions and the Chobe riverfront's elephants. A night at Victoria Falls, then 2 nights in Istanbul on the way home. ~$6,215 pp.",
       "file": "data/trips/botswana-selfdrive.json"
+    },
+    {
+      "id": "botswana-drive",
+      "label": "Botswana drive only · Dec 30",
+      "summary": "Just the driving: a self-drive 4x4 with two rooftop tents from Maun to Kasane through Nxai Pan, the Central Kalahari, Moremi, Khwai, Savuti…",
+      "file": "data/trips/botswana-drive.json"
     }
   ]
 }
