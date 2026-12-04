@@ -2,8 +2,8 @@
   "id": "botswana-drive",
   "label": "Botswana drive only · Dec 30",
   "title": "Botswana self-drive: Maun to Kasane through Nxai Pan, the Central Kalahari, Moremi, Khwai, Savuti and Chobe",
-  "summary": "Just the driving: a self-drive 4x4 with two rooftop tents from Maun to Kasane through Nxai Pan, the Central Kalahari, Moremi, Khwai, Savuti and Chobe, then a shuttle to Victoria Falls Airport. Flights not included. ~$3,245 pp.",
-  "overview": "- **Dates:** Wed Dec 30 → Tue Jan 12. Flights to and from the region are not part of this plan. 13 nights in Botswana (11 camping, 2 in Maun).\n- **Route (one-way, Maun → Kasane):** Maun 1n → **Nxai Pan 2n** → **CKGR Deception Valley 2n** → **Khama Rhino Sanctuary 1n** → Maun 1n (restock, fill every tank) → **Third Bridge 1n** → **Xakanaxa 1n** → **Khwai 2n** → **Savuti 1n** → **Chobe Riverfront (Ihaha) 1n** → return the 4x4 in Kasane → shuttle to Victoria Falls Airport.\n- **What this is:** a camping self-drive through Botswana in the green season, built to see as many of the famous animals as possible: **lions, cheetah, leopard, elephants, hippos, crocodiles, buffalo, giraffe and rhino**.\n- **The vehicle:** Avis Safari Hilux Double Cab Bushcamper with **two rooftop tents** (one each), big fridge, hot water and solar, with Super Cover (zero excess).\n- **⛽ Fuel is the critical item:** no fuel in any park, and none between Maun and Kasane: ~800–900 km over 7 days, mostly deep sand. Carry **≥160 L** (the 150 L tank plus a 20 L jerry can), fill everything in Maun on Jan 5, and top up at Rakops and Letlhakane on the Kalahari leg.\n- **Cats:** Kalahari lions and cheetah at Nxai Pan and Deception; leopard best at Khwai (guided morning and night drives) and Moremi; Savuti's lions; wild dog possible at Khwai and Savuti.\n- **Rhino:** Khama Rhino Sanctuary near Serowe: white rhino almost certain, black rhino possible.\n- **Elephants, hippos, crocodiles:** elephant bulls at Nxai Pan, herds at Khwai, Savuti and Chobe; hippos and crocodiles at Third Bridge, Xakanaxa (boat trip), Khwai, the Chobe riverfront and the Zambezi sunset cruise.\n- **Season:** El Niño is forecast to make this a drier-than-normal rainy season, which concentrates animals along the rivers and waterholes but may make the Kalahari greening patchier. Hot (32–40 °C), with afternoon storms.\n- **The catch:** you drive, cook and navigate yourselves, on sand and black-clay mud; no self-driving after dark in the parks. Book every campsite before collecting the car.\n\n- **Budget: ~$3,245 pp** (≈ $6,490 for two), without international or regional flights.",
+  "summary": "Just the driving: a self-drive 4x4 with two rooftop tents from Maun to Kasane through Nxai Pan, the Central Kalahari, Moremi (Third Bridge), Khwai, Savuti and the Chobe riverfront, then a shuttle to Victoria Falls Airport. Flights not included. ~$3,084 pp.",
+  "overview": "- **Dates:** Wed Dec 30 → Tue Jan 12. Flights to and from the region are not part of this plan. 13 nights in Botswana (11 camping, 2 in Maun).\n- **Route (one-way, Maun → Kasane):** Maun 1n → **Nxai Pan 2n** → **CKGR Deception Valley 2n** → Maun 1n (restock, fill every tank) → **Moremi: Third Bridge 2n** → **Khwai (Magotho) 2n** → **Savuti 2n** → **Chobe Riverfront (Ihaha) 1n** → return the 4x4 in Kasane → shuttle to Victoria Falls Airport.\n- **Hardest days:** Jan 2 (Nxai Pan → Deception Valley, 7–9h) and Jan 9 (Khwai → Savuti, the riskiest leg). Start both at dawn. Gates open ~6am and close ~6:30pm; no driving in the parks after dark, so aim to reach camp by 4–5pm. After heavy rain add 30–50% to drive times.\n- **⛽ Fuel:** no fuel in any park. Fill up at Rakops on Jan 2 and fill everything in Maun on Jan 4: ~565 km of sand to Kasane with no fuel.\n- **What this is:** a camping self-drive through Botswana in the green season, built to see as many of the famous animals as possible: **lions, cheetah, leopard, elephants, hippos, crocodiles, buffalo and giraffe**.\n- **The vehicle:** Avis Safari Hilux Double Cab Bushcamper with **two rooftop tents** (one each), big fridge, hot water and solar, with Super Cover (zero excess).\n- **Cats:** Kalahari lions and cheetah at Nxai Pan and Deception; leopard best at Khwai (guided morning and night drives) and Moremi; Savuti's lions; wild dog possible at Khwai and Savuti.\n- **Elephants, hippos, crocodiles:** elephant bulls at Nxai Pan, herds at Khwai, Savuti and Chobe; hippos and crocodiles at Third Bridge, Khwai, the Chobe riverfront and the Zambezi sunset cruise.\n- **Season:** El Niño is forecast to make this a drier-than-normal rainy season, which concentrates animals along the rivers and waterholes but may make the Kalahari greening patchier. Hot (32–40 °C), with afternoon storms.\n- **The catch:** you drive, cook and navigate yourselves, on sand and black-clay mud; no self-driving after dark in the parks. Book every campsite before collecting the car.\n\n- **Budget: ~$3,084 pp** (≈ $6,168 for two), without international or regional flights.",
   "dates": {
     "depart": "2026-12-30",
     "return": "2027-01-12"
@@ -38,12 +38,12 @@
     },
     {
       "date": "2027-01-02",
-      "day_label": "Day 4 – Sat",
       "location": "Nxai Pan → Central Kalahari (Deception Valley)",
-      "title": "To the Central Kalahari",
-      "details": "~6h: back to the tar, west to Motopi, south to Rakops (⛽ last fuel before the CKGR: fill the tank and the jerry can), then Matswere gate and Deception Valley. Afternoon drive in the valley.",
+      "title": "To the Central Kalahari (hard day: leave at dawn)",
+      "details": "~290 km, 7–9h. Sand back to the tar, paved through Motopi to Rakops (⛽ last fuel: fill the tank and the jerry can), gravel to Matswere gate, then sand to Deception Valley. Aim to reach camp by 4–5pm.",
       "overnight": "Deception Valley campsite (CKGR)",
-      "meals": "Self-catering"
+      "meals": "Self-catering",
+      "day_label": "Day 4 – Sat"
     },
     {
       "date": "2027-01-03",
@@ -56,52 +56,43 @@
     },
     {
       "date": "2027-01-04",
-      "day_label": "Day 6 – Mon",
-      "location": "Deception Valley → Khama Rhino Sanctuary",
-      "title": "Out of the Kalahari to the rhinos",
-      "details": "Dawn drive, then out at Matswere by mid-morning. Rakops and Letlhakane (⛽ fuel and shops), then Serowe to the sanctuary (~4–5h). Afternoon guided drive or self-drive around the pans and waterholes: white rhino almost certain, black rhino possible, plus giraffe, zebra and eland.",
-      "overnight": "Khama Rhino Sanctuary campsite",
-      "meals": "Self-catering"
+      "location": "Deception Valley → Maun",
+      "title": "Out of the Kalahari, restock in Maun",
+      "details": "~235 km, 5–7h. Dawn drive, then out at Matswere, gravel and sand to Rakops, paved to Maun. **⛽ Fill the tank and every jerry can: there is no fuel between Maun and Kasane (~565 km of sand).** Restock 7 days of food and 80+ litres of water, do laundry.",
+      "overnight": "Lodge in Maun",
+      "meals": "Self-catering; D own",
+      "day_label": "Day 6 – Mon"
     },
     {
       "date": "2027-01-05",
-      "day_label": "Day 7 – Tue",
-      "location": "Khama Rhino Sanctuary → Maun",
-      "title": "Rhinos at dawn, then restock in Maun",
-      "details": "Dawn rhino drive, then ~5–6h to Maun via Letlhakane, Rakops and Motopi. **⛽ Fill the tank and all jerry cans to the brim: there is no fuel between Maun and Kasane (~800–900 km, mostly deep sand).** Restock 6 days of food and 80+ litres of water, do laundry, check the tyres.",
-      "overnight": "Lodge in Maun",
-      "meals": "Self-catering; D own"
+      "location": "Maun → Moremi (Third Bridge)",
+      "title": "Into Moremi: Third Bridge",
+      "details": "~150 km, 4–5h. Gravel to South Gate, then sand and water crossings to Third Bridge (ask at South Gate which tracks are open). Afternoon on the Mboma loop: lion, leopard, hippos, crocodiles, red lechwe.",
+      "overnight": "Third Bridge campsite, Moremi",
+      "meals": "Self-catering",
+      "day_label": "Day 7 – Tue"
     },
     {
       "date": "2027-01-06",
-      "day_label": "Day 8 – Wed",
-      "location": "Maun → Moremi (Third Bridge)",
-      "title": "Into Moremi: Third Bridge",
-      "details": "~2h to South Gate, then ~1.5h to Third Bridge (ask at South Gate which tracks are open after the floods; if Third Bridge is closed, spend both Moremi nights at Xakanaxa). Afternoon on the Mboma loop: lion, leopard, hippos, crocodiles, red lechwe, elephants.",
+      "location": "Third Bridge",
+      "title": "Third Bridge: Mboma, Fourth Bridge and Dombo",
+      "details": "Zero transfer. Dawn and late-afternoon drives around Mboma Island, Fourth Bridge and the Dombo hippo pool.",
       "overnight": "Third Bridge campsite, Moremi",
-      "meals": "Self-catering"
+      "meals": "Self-catering",
+      "day_label": "Day 8 – Wed"
     },
     {
       "date": "2027-01-07",
-      "day_label": "Day 9 – Thu",
-      "location": "Third Bridge → Xakanaxa",
-      "title": "Moremi lagoons and a boat trip",
-      "details": "Dawn drive, then slowly via Fourth Bridge and the Dombo hippo pool to Xakanaxa (~1.5h without stops). Afternoon boat trip on the lagoon for hippos and crocodiles up close (check it's running at January water levels; Mboma is the backup).",
-      "overnight": "Xakanaxa campsite, Moremi",
-      "meals": "Self-catering"
+      "location": "Third Bridge → Khwai (Magotho)",
+      "title": "Through Xakanaxa to Khwai",
+      "details": "~90 km, 3–4h on sand, via Xakanaxa and North Gate into the Khwai community area. Afternoon along the Khwai River: elephants, hippos, leopard, wild dog.",
+      "overnight": "Khwai (Magotho) community campsite",
+      "meals": "Self-catering",
+      "day_label": "Day 9 – Thu"
     },
     {
       "date": "2027-01-08",
       "day_label": "Day 10 – Fri",
-      "location": "Xakanaxa → Khwai",
-      "title": "Dawn drive, then Khwai",
-      "details": "Dawn drive at Xakanaxa, then ~1.5–2h east via North Gate into the Khwai community area. Afternoon along the Khwai River: elephants, hippos, leopard, wild dog.",
-      "overnight": "Khwai (Magotho) community campsite",
-      "meals": "Self-catering"
-    },
-    {
-      "date": "2027-01-09",
-      "day_label": "Day 11 – Sat",
       "location": "Khwai",
       "title": "Khwai: guided drives for leopard and wild dog",
       "details": "Zero transfer. A Khwai community guide for the morning (off-road driving is allowed here) and a guided night drive in the evening: the best chance at leopard, plus genets, servals and owls.",
@@ -109,20 +100,29 @@
       "meals": "Self-catering"
     },
     {
-      "date": "2027-01-10",
-      "day_label": "Day 12 – Sun",
+      "date": "2027-01-09",
       "location": "Khwai → Savuti (Chobe NP)",
-      "title": "To Savuti",
-      "details": "~3–4h via Mababe gate on deep sand. Ask the Khwai guides that morning whether the Marsh road or the Sand Ridge road is better (black-clay mud after rain). Afternoon on the Savuti Marsh and channel: lions, zebra on their green-season migration, elephants. Fuel check: you should still have well over half.",
+      "title": "To Savuti (riskiest leg: leave at dawn)",
+      "details": "~110 km, 4–6h. Mababe gate, then the Sand Ridge road (deep sand; the Marsh road can be black-clay mud after rain). Ask the Khwai guides that morning. Afternoon on the Savuti Marsh: lions, zebra on their green-season migration, elephants.",
       "overnight": "Savuti campsite",
-      "meals": "Self-catering"
+      "meals": "Self-catering",
+      "day_label": "Day 11 – Sat"
+    },
+    {
+      "date": "2027-01-10",
+      "location": "Savuti",
+      "title": "Savuti: the marsh and channel",
+      "details": "Zero transfer. Dawn and dusk on the marsh, the channel and the Leopard Rocks; midday at camp.",
+      "overnight": "Savuti campsite",
+      "meals": "Self-catering",
+      "day_label": "Day 12 – Sun"
     },
     {
       "date": "2027-01-11",
       "day_label": "Day 13 – Mon",
       "location": "Savuti → Chobe Riverfront",
       "title": "North to the Chobe River",
-      "details": "Dawn drive at Savuti, then north via Ghoha Hills gate, Kachikau and Ngoma (~4–5h), entering the riverfront from the west. Afternoon drive: elephant herds, buffalo, hippos, crocodiles, puku, sable.",
+      "details": "~180 km, 5–6h. Sand to Ghoha Hills gate and Kachikau, paved to Ngoma, then the riverfront track west to Ihaha. Afternoon drive: elephant herds, buffalo, hippos, crocodiles, puku, sable.",
       "overnight": "Ihaha campsite, Chobe Riverfront",
       "meals": "Self-catering"
     },
@@ -131,7 +131,7 @@
       "day_label": "Day 14 – Tue",
       "location": "Chobe Riverfront → Kasane → Victoria Falls Airport",
       "title": "Last game drive, return the car, shuttle to Victoria Falls Airport",
-      "details": "Dawn drive east along the riverfront to Sedudu gate. ⛽ Refuel in Kasane, clean out the vehicle and return it at the Kasane depot ~12:00. Shuttle to Victoria Falls Airport (~2h with the Kazungula border; Zimbabwe visa on arrival).",
+      "details": "~35 km, 1–1.5h: dawn drive east along the riverfront sand track to Sedudu gate, then paved into Kasane. ⛽ Refuel, clean out the vehicle and return it at the Kasane depot ~12:00. Shuttle to Victoria Falls Airport (~100 km, ~2h over the Kazungula border).",
       "overnight": "Departs from Victoria Falls Airport",
       "meals": "Self-catering; own"
     }
@@ -177,43 +177,17 @@
       "booking": "DWNP Reservations (no online system). Gaborone +267 318 0774 or +267 397 1405 · Maun +267 686 1265 / 686 0368 · dwnp@gov.bw. Phone first; email is slow."
     },
     {
-      "name": "Khama Rhino Sanctuary campsite",
-      "place": "KRS",
-      "location": "Near Serowe, Central District",
-      "nights": 1,
-      "pppn_usd": 18,
-      "style": "Campsite",
-      "includes": "Shaded sites, hot showers; book via krst@khamarhinosanctuary.org.bw or the online portal. Guided drives and rhino trails available.",
-      "why": "The trip's rhino stop: white rhino almost certain, black rhino possible.",
-      "alternatives": "Chalets at the sanctuary.",
-      "url": "https://khamarhinosanctuary.org.bw",
-      "booking": "Khama Rhino Sanctuary Trust. Reception +267 463 0713 · krst@khamarhinosanctuary.org.bw · khamarhinosanctuary.org.bw/bookings."
-    },
-    {
       "name": "Third Bridge campsite, Moremi",
       "place": "TBR",
       "location": "Third Bridge, Moremi Game Reserve",
-      "nights": 1,
+      "nights": 2,
       "pppn_usd": 50,
       "style": "Campsite",
       "includes": "Xomae-run; ablution block, unfenced.",
       "why": "Mboma loop and the lagoons: lion, leopard, hippos, crocodiles.",
-      "alternatives": "A second night at Xakanaxa, or South Gate, if it hasn't reopened after the floods.",
+      "alternatives": "South Gate or Xakanaxa (Kwalate) if Third Bridge is full or still closed after the floods.",
       "url": "https://moremipark.com/lodges/third-bridge-campsite/",
       "booking": "Xomae Group, Maun. WhatsApp +267 7320 4634 · reservations@xomaecamps.co.bw · office +267 686 2221."
-    },
-    {
-      "name": "Xakanaxa campsite, Moremi",
-      "place": "XAK",
-      "location": "Xakanaxa, Moremi Game Reserve",
-      "nights": 1,
-      "pppn_usd": 50,
-      "style": "Campsite",
-      "includes": "Kwalate-run (kwalatesafari@gmail.com, +267 686 1448); ablution block.",
-      "why": "On the lagoons: hippos, leopard area, boat station nearby.",
-      "alternatives": "South Gate or Third Bridge.",
-      "url": "https://semowi.com/xakanaxa-campsite-booking-guide/",
-      "booking": "Kwalate Safaris, Maun. kwalatesafari@gmail.com · +267 686 5551 · mobiles +267 7130 8283 / 7130 7435. Pay only with details given by phone (a look-alike site exists)."
     },
     {
       "name": "Khwai (Magotho) community campsite",
@@ -232,7 +206,7 @@
       "name": "Savuti campsite",
       "place": "SAV",
       "location": "Savuti, Chobe National Park",
-      "nights": 1,
+      "nights": 2,
       "pppn_usd": 52,
       "style": "Campsite",
       "includes": "SKL-run (reservations@sklcamps.co.bw); ablutions, hot water some of the time.",
@@ -274,34 +248,34 @@
     },
     {
       "category": "Fuel",
-      "item": "~2,600 km of diesel",
-      "per_person_usd": 230,
-      "low_usd": 180,
-      "high_usd": 320,
-      "notes": "~15–18 L/100 km in sand. ⛽ Fuel only at Maun, Rakops, Letlhakane and Kasane; none for ~800–900 km between Maun (Jan 5) and Kasane (Jan 12)."
+      "item": "~1,300 km of diesel",
+      "per_person_usd": 130,
+      "low_usd": 100,
+      "high_usd": 180,
+      "notes": "~15–18 L/100 km in sand. ⛽ Fuel at Maun, Rakops and Kasane only; none for ~565 km between Maun (Jan 4) and Kasane (Jan 12)."
     },
     {
       "category": "Park fees",
-      "item": "Nxai Pan and CKGR 5 days; Moremi and Chobe 6 days; Khama entry; vehicle fees",
-      "per_person_usd": 220,
-      "low_usd": 170,
-      "high_usd": 320,
+      "item": "Nxai Pan and CKGR ~5 days; Moremi 3 days; Chobe 4 days; vehicle fees",
+      "per_person_usd": 210,
+      "low_usd": 160,
+      "high_usd": 300,
       "notes": "P190 (~$14) pp/day at Nxai and the CKGR; P270 (~$20) at Moremi and Chobe. Check for fee changes before you go."
     },
     {
       "category": "Campsites",
-      "item": "11 nights: Nxai 2, Deception 2, Khama 1, Third Bridge 1, Xakanaxa 1, Khwai 2, Savuti 1, Ihaha 1",
-      "per_person_usd": 390,
-      "low_usd": 300,
-      "high_usd": 550,
+      "item": "11 nights: Nxai 2, Deception 2, Third Bridge 2, Khwai 2, Savuti 2, Ihaha 1",
+      "per_person_usd": 414,
+      "low_usd": 331,
+      "high_usd": 579,
       "notes": "Book all of them before collecting the vehicle; rangers check bookings at the gates."
     },
     {
       "category": "Wildlife activities",
-      "item": "Khwai guided morning drive and night drive, Xakanaxa boat trip, Khama guided drive",
-      "per_person_usd": 185,
-      "low_usd": 140,
-      "high_usd": 260,
+      "item": "Khwai guided morning drive and night drive",
+      "per_person_usd": 110,
+      "low_usd": 80,
+      "high_usd": 170,
       "notes": ""
     },
     {
@@ -369,12 +343,12 @@
       "notes": "Recovery if you get stuck, an extra night if a road floods, a lodge night if a campsite falls through."
     }
   ],
-  "budget_total_per_person_usd": 3245,
+  "budget_total_per_person_usd": 3084,
   "alternatives": [
     {
       "id": "scenic-flight",
       "name": "Okavango scenic flight from Maun",
-      "description": "45–60 min over the Delta in a small plane on the afternoon of the Jan 5 restock day.",
+      "description": "45–60 min over the Delta in a small plane from Maun, late on Jan 4 if you are back early, or early on Jan 5.",
       "cost_delta_per_person_usd": 150
     },
     {
@@ -391,11 +365,11 @@
     },
     {
       "when": "Now (Nov 22)",
-      "task": "Email every campsite (Xomae: Nxai Pan + Third Bridge; DWNP: Deception; Khama; Kwalate: Xakanaxa + Ihaha; Khwai Trust: Magotho + guides; SKL: Savuti). Phone Xomae and SKL on Monday. Ask to be waitlisted for anything full."
+      "task": "Email every campsite (Xomae: Nxai Pan + Third Bridge; DWNP: Deception; Kwalate: Ihaha; Khwai Trust: Magotho + guides; SKL: Savuti). Phone Xomae and SKL on Monday. Ask to be waitlisted for anything full."
     },
     {
       "when": "This week",
-      "task": "Book your flight into Maun (Dec 30) and out of Victoria Falls (Jan 12), the Maun lodge (Dec 30, Jan 5), the Kasane → Victoria Falls Airport shuttle and the Xakanaxa boat trip. Pay the Botswana levy online."
+      "task": "Book your flight into Maun (Dec 30) and out of Victoria Falls (Jan 12), the Maun lodge (Dec 30, Jan 4), the Kasane → Victoria Falls Airport shuttle. Pay the Botswana levy online."
     },
     {
       "when": "Now",
@@ -406,18 +380,16 @@
       "task": "Check rainfall reports and road notes for the CKGR, Nxai Pan, Moremi and the Mababe–Savuti track. Check the Zimbabwe visa fee. Download offline maps."
     }
   ],
-  "practical": "## Entry\n- **Botswana:** no visa for US citizens (up to 90 days). Pay the $30 Tourism Development Levy online beforehand. Passport valid 6+ months with 2 blank pages.\n- **South Africa (transit):** visa-free for US citizens; you clear immigration at Johannesburg on Dec 29 and again for the Jan 13 connection.\n- **Zimbabwe (Victoria Falls):** US citizens get a visa on arrival at Kazungula (~$30 single entry; check the current fee). Carry US dollars in small notes.\n- **Türkiye:** visa-free for US citizens (90 days).\n\n## Johannesburg\n- Stay at a hotel connected to the terminal; you never leave the airport precinct. Go out only in daylight, by Uber or hotel car, with phones and cameras out of sight. Avoid the inner city (CBD, Hillbrow).\n\n## Driving\n- **Left-hand traffic.** Both drivers need a US licence; an International Driving Permit is advisable.\n- Deflate to ~1.6 bar in sand; re-inflate on the tar. Never drive the parks after dark.\n- **Black-clay mud** on the CKGR pans, around Nxai and on the Mababe–Savuti track after rain: stay on the tracks and turn back rather than get stuck alone.\n- **⛽ Fuel:** Maun, Rakops (last before the CKGR), Letlhakane and Kasane only. **Nothing between Maun (Jan 5) and Kasane (Jan 12):** ~800–900 km, mostly deep sand, at ~15–18 L/100 km. Carry ≥160 L, fill everything in Maun and track consumption daily. If you're below half at Khwai, skip detours and head for Kasane.\n- Carry 20+ litres of water each beyond drinking needs, and the satellite phone. Tell the rental firm your route.\n\n## Camping\n- Unfenced sites: lions, hyenas and elephants walk through. Sleep in the rooftop tents, zip up, never walk away from the car after dark, and keep food in the vehicle.\n- No showers at Deception Valley; Khwai's are unreliable. Ask the rental firm for a camp shower.\n- Charge phones and camera batteries while driving (USB/12V); don't drain the fridge battery overnight. Mains power in Maun, Khama, Victoria Falls.\n- Bring firewood from Maun; collecting it in the parks isn't allowed.\n\n## Food\n- Big shops in Maun on Dec 30 (5 days) and Jan 5 (6 days); top-up at Letlhakane on Jan 4. Fresh meat for 3–4 days, then tins, pasta, rice, eggs, long-life milk.\n\n## Money\n- Botswana pula; cards work in Maun and Kasane. Carry pula for gates, firewood and tips, and US dollars for Zimbabwe.\n\n## Season\n- Late December–January: hot (32–40 °C), afternoon thunderstorms. A drier El Niño year is forecast, which concentrates animals near permanent water.\n\n## Health and safety\n- Malaria risk in Moremi, Khwai, Chobe and Victoria Falls: take prophylaxis. The nearest hospitals are in Maun and Kasane; evacuation cover is essential.\n\n## Istanbul in January\n- Cold and often wet (~4–9 °C): pack a warm layer and a rain jacket, which you'll also want on Kalahari dawn drives.\n",
+  "practical": "## Entry\n- **Botswana:** no visa for US citizens (up to 90 days). Pay the $30 Tourism Development Levy online beforehand. Passport valid 6+ months with 2 blank pages.\n- **South Africa (transit):** visa-free for US citizens; you clear immigration at Johannesburg on Dec 29 and again for the Jan 13 connection.\n- **Zimbabwe (Victoria Falls):** US citizens get a visa on arrival at Kazungula (~$30 single entry; check the current fee). Carry US dollars in small notes.\n- **Türkiye:** visa-free for US citizens (90 days).\n\n## Johannesburg\n- Stay at a hotel connected to the terminal; you never leave the airport precinct. Go out only in daylight, by Uber or hotel car, with phones and cameras out of sight. Avoid the inner city (CBD, Hillbrow).\n\n## Driving\n- **Left-hand traffic.** Both drivers need a US licence; an International Driving Permit is advisable.\n- Deflate to ~1.6 bar in sand; re-inflate on the tar. Never drive the parks after dark.\n- **Black-clay mud** on the CKGR pans, around Nxai and on the Mababe–Savuti track after rain: stay on the tracks and turn back rather than get stuck alone.\n- **⛽ Fuel:** Maun, Rakops (last before the CKGR) and Kasane only. **Nothing between Maun (Jan 4) and Kasane (Jan 12):** ~565 km, mostly deep sand, at ~15–18 L/100 km. Carry ≥160 L, fill everything in Maun and track consumption daily. If you're below half at Khwai, skip detours and head for Kasane.\n- Carry 20+ litres of water each beyond drinking needs, and the satellite phone. Tell the rental firm your route.\n\n## Camping\n- Unfenced sites: lions, hyenas and elephants walk through. Sleep in the rooftop tents, zip up, never walk away from the car after dark, and keep food in the vehicle.\n- No showers at Deception Valley; Khwai's are unreliable. Ask the rental firm for a camp shower.\n- Charge phones and camera batteries while driving (USB/12V); don't drain the fridge battery overnight. Mains power in Maun.\n- Bring firewood from Maun; collecting it in the parks isn't allowed.\n\n## Food\n- Big shops in Maun on Dec 30 (5 days) and Jan 4 (8 days); small top-up at Rakops on Jan 2. Fresh meat for 3–4 days, then tins, pasta, rice, eggs, long-life milk.\n\n## Money\n- Botswana pula; cards work in Maun and Kasane. Carry pula for gates, firewood and tips, and US dollars for Zimbabwe.\n\n## Season\n- Late December–January: hot (32–40 °C), afternoon thunderstorms. A drier El Niño year is forecast, which concentrates animals near permanent water.\n\n## Health and safety\n- Malaria risk in Moremi, Khwai, Chobe and Victoria Falls: take prophylaxis. The nearest hospitals are in Maun and Kasane; evacuation cover is essential.\n\n## Istanbul in January\n- Cold and often wet (~4–9 °C): pack a warm layer and a rain jacket, which you'll also want on Kalahari dawn drives.\n",
   "open_questions": [
     "Do the campsites confirm? Savuti and Nxai Pan over New Year are the hardest to replace.",
-    "What is the one-way fee to Kasane? If it's high, the Maun loop saves money but drops Savuti, Chobe and Victoria Falls.",
-    "Is Third Bridge open after the 2026 floods? If not, 2 nights at Xakanaxa."
+    "Is Third Bridge open after the 2026 floods? If not, South Gate or Xakanaxa."
   ],
   "sources": [
     "https://www.google.com/travel/flights",
     "https://www.drivesouthafrica.com/?p=20312",
     "https://blog.tracks4africa.co.za/how-to-book-campsites-in-botswana-national-parks/",
     "https://khwaitrust.co.bw/camp-sites.html",
-    "https://khamarhinosanctuary.org.bw",
     "https://app.ioverlander.com/places/6329-savuti-campsite",
     "https://moremipark.com/lodges/third-bridge-campsite/",
     "https://www.africanreservations.com/CKGR-Campsites",
@@ -446,13 +418,6 @@
       "name": "Deception Valley (CKGR)",
       "lat": -21.42,
       "lng": 23.72,
-      "kind": "nature",
-      "country": "Botswana"
-    },
-    "KRS": {
-      "name": "Khama Rhino Sanctuary",
-      "lat": -22.37,
-      "lng": 26.72,
       "kind": "nature",
       "country": "Botswana"
     },
@@ -512,80 +477,64 @@
       "from": "MUB",
       "to": "NXP",
       "mode": "road",
-      "duration": "~3h",
-      "detail": "Tar, then 35 km of deep sand"
+      "duration": "~3–4h",
+      "detail": "~180 km: paved, then ~37 km of deep sand"
     },
     {
       "date": "2027-01-02",
       "from": "NXP",
       "to": "DEC",
       "mode": "road",
-      "duration": "~6h",
-      "detail": "Motopi, Rakops (fuel), Matswere gate"
+      "duration": "~7–9h",
+      "detail": "~290 km: sand, paved via Motopi to Rakops (fuel), gravel to Matswere gate, sand"
     },
     {
       "date": "2027-01-04",
       "from": "DEC",
-      "to": "KRS",
+      "to": "MUB",
       "mode": "road",
-      "duration": "~4–5h",
-      "detail": "Matswere, Rakops and Letlhakane (fuel), Serowe"
+      "duration": "~5–7h",
+      "detail": "~235 km: sand and gravel, then paved; fill every tank"
     },
     {
       "date": "2027-01-05",
-      "from": "KRS",
-      "to": "MUB",
-      "mode": "road",
-      "duration": "~5–6h",
-      "detail": "Letlhakane, Rakops, Motopi; fill every tank"
-    },
-    {
-      "date": "2027-01-06",
       "from": "MUB",
       "to": "TBR",
       "mode": "road",
-      "duration": "~3.5h",
-      "detail": "Via South Gate"
+      "duration": "~4–5h",
+      "detail": "~150 km: gravel to South Gate, then sand and water crossings"
     },
     {
       "date": "2027-01-07",
       "from": "TBR",
-      "to": "XAK",
-      "mode": "road",
-      "duration": "~1.5h",
-      "detail": "Via Fourth Bridge and Dombo"
-    },
-    {
-      "date": "2027-01-08",
-      "from": "XAK",
       "to": "KHW",
       "mode": "road",
-      "duration": "~1.5–2h",
-      "detail": "Via North Gate"
+      "duration": "~3–4h",
+      "detail": "~90 km of sand via Xakanaxa and North Gate"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-09",
       "from": "KHW",
       "to": "SAV",
       "mode": "road",
-      "duration": "~3–4h",
-      "detail": "Via Mababe gate; deep sand, mud possible"
+      "duration": "~4–6h",
+      "detail": "~110 km: Mababe gate, then the Sand Ridge road. Riskiest leg"
     },
     {
       "date": "2027-01-11",
       "from": "SAV",
       "to": "CHO",
       "mode": "road",
-      "duration": "~4–5h",
-      "detail": "Ghoha Hills gate, Kachikau, Ngoma"
+      "duration": "~5–6h",
+      "detail": "~180 km: sand to Ghoha gate and Kachikau, paved to Ngoma, riverfront track"
     },
     {
       "date": "2027-01-12",
       "from": "CHO",
       "to": "BBK",
       "mode": "road",
-      "duration": "~1.5h",
-      "detail": "Riverfront to Sedudu gate; first fuel since Maun; return the car"
+      "duration": "~1–1.5h",
+      "detail": "~35 km riverfront track, then paved; return the car"
     },
     {
       "date": "2027-01-12",
@@ -593,7 +542,7 @@
       "to": "VFA",
       "mode": "road",
       "duration": "~2h",
-      "detail": "Shuttle via the Kazungula border to the airport"
+      "detail": "~100 km shuttle over the Kazungula border"
     }
   ],
   "stays": [
@@ -616,39 +565,27 @@
       "label": "Deception Valley"
     },
     {
-      "place": "KRS",
-      "from": "2027-01-04",
-      "nights": 1,
-      "label": "Khama Rhino Sanctuary"
-    },
-    {
       "place": "MUB",
-      "from": "2027-01-05",
+      "from": "2027-01-04",
       "nights": 1,
       "label": "Maun"
     },
     {
       "place": "TBR",
-      "from": "2027-01-06",
-      "nights": 1,
+      "from": "2027-01-05",
+      "nights": 2,
       "label": "Third Bridge"
     },
     {
-      "place": "XAK",
-      "from": "2027-01-07",
-      "nights": 1,
-      "label": "Xakanaxa"
-    },
-    {
       "place": "KHW",
-      "from": "2027-01-08",
+      "from": "2027-01-07",
       "nights": 2,
       "label": "Khwai"
     },
     {
       "place": "SAV",
-      "from": "2027-01-10",
-      "nights": 1,
+      "from": "2027-01-09",
+      "nights": 2,
       "label": "Savuti"
     },
     {
@@ -658,7 +595,7 @@
       "label": "Chobe Riverfront"
     }
   ],
-  "fatigue_check": "Jan 2: ~6h Nxai → Deception. Jan 4–5: ~4–5h to Khama, then ~5–6h to Maun and the big restock.\nJan 10–11: deep sand and possible mud to Savuti, then ~4–5h to the Chobe River.\nZero-transfer days: Jan 1, Jan 3, Jan 9.",
+  "fatigue_check": "Jan 2: 7–9h Nxai Pan → Deception Valley. Jan 4: 5–7h back to Maun and the big restock. Jan 5: 4–5h to Third Bridge.\nJan 9: 4–6h Khwai → Savuti on the Sand Ridge road, the riskiest leg. Jan 11: 5–6h to the Chobe River.\nZero-transfer days: Jan 1, Jan 3, Jan 6, Jan 8, Jan 10.",
   "hero_photo": "Central_Kalahari_Game_Reserve",
   "photos": {
     "NXP": {
@@ -675,13 +612,6 @@
         "Central_Kalahari_Game_Reserve",
         "Lion",
         "Gemsbok"
-      ]
-    },
-    "KRS": {
-      "name": "Khama Rhino Sanctuary",
-      "wiki": [
-        "Khama_Rhino_Sanctuary",
-        "White_rhinoceros"
       ]
     },
     "XAK": {
@@ -740,18 +670,6 @@
       "odds": "Possible"
     },
     {
-      "name": "White rhinoceros",
-      "wiki": "White_rhinoceros",
-      "where": "Khama Rhino Sanctuary",
-      "odds": "Near-certain"
-    },
-    {
-      "name": "Black rhinoceros",
-      "wiki": "Black_rhinoceros",
-      "where": "Khama Rhino Sanctuary",
-      "odds": "Possible"
-    },
-    {
       "name": "African bush elephant",
       "wiki": "African_bush_elephant",
       "where": "Nxai Pan waterhole, Khwai, Savuti, Chobe Riverfront",
@@ -760,19 +678,19 @@
     {
       "name": "Hippopotamus",
       "wiki": "Hippopotamus",
-      "where": "Third Bridge, Xakanaxa, Khwai Hippo Pools, Chobe, Zambezi cruise",
+      "where": "Third Bridge, Khwai Hippo Pools, Chobe",
       "odds": "Near-certain"
     },
     {
       "name": "Nile crocodile",
       "wiki": "Nile_crocodile",
-      "where": "Xakanaxa boat trip, Third Bridge, Chobe, Zambezi cruise",
+      "where": "Third Bridge, Chobe",
       "odds": "Near-certain"
     },
     {
       "name": "Giraffe",
       "wiki": "Giraffe",
-      "where": "Moremi, Khwai, Deception Valley, Khama, Nxai Pan",
+      "where": "Moremi, Khwai, Deception Valley, Nxai Pan",
       "odds": "Near-certain"
     },
     {
@@ -836,7 +754,7 @@
       "crowds": 2,
       "numbers": 4.5,
       "diversity": 5,
-      "note": "All of the Big Five plus hippos, crocodiles and giraffe, and Victoria Falls. Empty in the Kalahari; Khwai and the Chobe riverfront are busier. You'll see a smaller share of the cats than on a guided trip, because nobody is tracking them for you."
+      "note": "All of the Big Five except rhino, plus hippos, crocodiles and giraffe. Empty in the Kalahari; Khwai and the Chobe riverfront are busier. You'll see a smaller share of the cats than on a guided trip, because nobody is tracking them for you."
     },
     "sites": [
       {
@@ -856,20 +774,12 @@
         "note": "Often no other vehicle at your pan. Springbok and gemsbok herds with lions and cheetah. No hippos, few elephants."
       },
       {
-        "name": "Khama Rhino Sanctuary",
-        "nights": 1,
-        "crowds": 2,
-        "numbers": 4,
-        "diversity": 3,
-        "note": "Small fenced sanctuary: white rhino almost guaranteed, black rhino possible, with giraffe, zebra and eland."
-      },
-      {
-        "name": "Moremi (Third Bridge, Xakanaxa)",
+        "name": "Moremi (Third Bridge)",
         "nights": 2,
         "crowds": 2,
         "numbers": 3,
         "diversity": 5,
-        "note": "The richest habitat mix: hippos, crocodiles, lechwe, elephants, lion, leopard, wild dog. A lagoon boat trip."
+        "note": "The richest habitat mix: hippos, crocodiles, lechwe, elephants, lion, leopard, wild dog."
       },
       {
         "name": "Khwai",
@@ -881,7 +791,7 @@
       },
       {
         "name": "Savuti",
-        "nights": 1,
+        "nights": 2,
         "crowds": 2,
         "numbers": 4,
         "diversity": 4,
@@ -894,26 +804,10 @@
         "numbers": 4,
         "diversity": 4,
         "note": "Elephants, buffalo, hippos and crocodiles along the river; fewer elephants than in the dry season."
-      },
-      {
-        "name": "Victoria Falls",
-        "nights": 1,
-        "crowds": 3,
-        "numbers": null,
-        "diversity": null,
-        "note": "Rising water in January: the falls are full, with less spray than at the March–April peak. Zambezi cruise for hippos and crocodiles."
-      },
-      {
-        "name": "Istanbul",
-        "nights": 2,
-        "crowds": 3,
-        "numbers": null,
-        "diversity": null,
-        "note": "After the New Year rush: busy at the big sights, but far calmer than the holiday weeks."
       }
     ],
     "pros": [
-      "All of the Big Five, including rhino at Khama, plus hippos, crocodiles and giraffe.",
+      "Four of the Big Five (no rhino), plus hippos, crocodiles and giraffe.",
       "Whole pans to yourselves in the Kalahari.",
       "Victoria Falls added without losing a safari day.",
       "Your own pace, one tent each, and well under the price of a guided trip."
